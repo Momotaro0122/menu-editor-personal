@@ -1,0 +1,5 @@
+[
+  ["Examples", {}],
+  ["Show Maya Version", {"language": "python", "command": "from maya import cmds\nprint(cmds.about(version=True))"}],
+  ["Print Greeting", {"language": "mel", "command": "print \"Hello from Maya.\\n\";"}]
+]
